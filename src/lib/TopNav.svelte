@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Radio, Home } from '@lucide/svelte';
+  import { Radio, Home, Activity, Goal } from '@lucide/svelte';
   import { page } from '$app/state';
 
   // Efecto tilt 3D (idéntico a quiniela / estudio-cine): la barra reacciona al
@@ -38,6 +38,22 @@
     <a href="/" class="nav-item" aria-current={page.url.pathname === '/' ? 'page' : undefined}>
       <Home size={16} strokeWidth={2.2} aria-hidden="true" />
       <span>Inicio</span>
+    </a>
+    <a
+      href="/motion"
+      class="nav-item"
+      aria-current={page.url.pathname === '/motion' ? 'page' : undefined}
+    >
+      <Activity size={16} strokeWidth={2.2} aria-hidden="true" />
+      <span>Motion</span>
+    </a>
+    <a
+      href="/score"
+      class="nav-item"
+      aria-current={page.url.pathname === '/score' ? 'page' : undefined}
+    >
+      <Goal size={16} strokeWidth={2.2} aria-hidden="true" />
+      <span>Score</span>
     </a>
   </nav>
 

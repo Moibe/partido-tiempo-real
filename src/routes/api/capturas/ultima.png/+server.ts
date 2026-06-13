@@ -1,7 +1,7 @@
 // GET /api/capturas/ultima.png?seccion=cancha — el frame más reciente de la
 // sección pedida (cancha por defecto), directo de memoria.
 import { error } from '@sveltejs/kit';
-import { capturador, NOMBRES_SECCION, type NombreSeccion } from '$lib/server/capturador';
+import { capturador, NOMBRES_SECCION, type NombreSeccion } from '@moibe/partido-nucleo';
 import type { RequestHandler } from './$types';
 
 export const GET: RequestHandler = ({ url }) => {

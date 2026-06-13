@@ -26,6 +26,7 @@
 	"dependencies": {
 		"@fontsource/roboto": "^5.2.10",
 		"@lucide/svelte": "^1.17.0",
+		"@moibe/partido-nucleo": "file:../partido-nucleo",
 		"playwright-core": "^1.60.0"
 	}
 }

@@ -1,6 +1,6 @@
 // GET /api/capturas/eventos — stream SSE: snapshot al conectar y un evento por
 // cada tick del capturador (guardada o repetida). La UI vive de esto.
-import { capturador } from '$lib/server/capturador';
+import { capturador } from '@moibe/partido-nucleo';
 import type { RequestHandler } from './$types';
 
 export const GET: RequestHandler = () => {

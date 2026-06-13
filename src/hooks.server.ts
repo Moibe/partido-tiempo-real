@@ -11,7 +11,7 @@
 import { error, type Handle } from '@sveltejs/kit';
 
 export const handle: Handle = async ({ event, resolve }) => {
-	if (event.request.method === 'POST' && event.url.pathname.startsWith('/api/capturas/')) {
+	if (event.request.method === 'POST' && event.url.pathname.startsWith('/api/')) {
 		const origin = event.request.headers.get('origin');
 		if (origin && origin !== event.url.origin) {
 			error(403, 'Origen no permitido.');

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { Play, Square } from '@lucide/svelte';
-	import type { EstadoCaptura, NombreSeccion } from '$lib/server/capturador';
+	import type { EstadoCaptura, NombreSeccion } from '@moibe/partido-nucleo';
 
 	// Mismo orden visual que el widget original: el preview lo recompone.
 	const SECCIONES_VISTA: { id: NombreSeccion; titulo: string }[] = [
