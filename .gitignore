@@ -24,4 +24,5 @@ vite.config.ts.timestamp-*
 
 # Capturas: perfil de Chrome dedicado y screenshots
 /.chrome-capturas
+/.chrome-verify-tmp
 /shots
